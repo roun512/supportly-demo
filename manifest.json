@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#194b3b",
     "theme_color": "#194b3b",
-    "description": "Book private audio sessions with a consultant.",
+    "description": "Friendly voice companionship for safely parked breaks.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
