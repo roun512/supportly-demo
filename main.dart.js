@@ -92318,7 +92318,7 @@ if(f==null)o=j
 else{o=f.w
 o=o===B.ab||o===B.ac}if(o===!0){f.toString
 B.b.L(g,A.b([new A.yy(f,j),B.o],h))}if(r.length===0){f=k.d===2
-o=f?"Your story starts here.":"Your first hello awaits."
+o=f?"Your story starts here.":"Your next hello awaits."
 n=f?"Completed and cancelled sessions will appear here, with their receipts.":"Choose a time for your next safely parked break. We\u2019ll keep it here for you."
 f=f?B.qi:B.fI
 g.push(new A.u3(o,n,f,A.dR("Find a time",new A.amb(a),B.m2),j))}for(f=r.length,m=0;m<r.length;r.length===f||(0,A.y)(r),++m){l=r[m]
